@@ -59,7 +59,7 @@
   },
   "homepage": "https://github.com/coderaiser/happy-style",
   "devDependencies": {
-    "@putout/plugin-printer": "^8.17.0",
+    "@putout/plugin-printer": "^9.0.0",
     "@putout/test": "^15.4.0",
     "eslint": "^10.0.3",
     "eslint-plugin-node": "^11.0.0",
