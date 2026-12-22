@@ -1,3 +1,13 @@
+2026.12.22, v1.0.10
+
+fix:
+- cd070cf happy-style: keep pseudo arguments, selector lists and deep combinator
+
+feature:
+- e369b24 happy-style: eslint-plugin-putout v32.1.0
+- 3a6d3a2 happy-style: @putout/test v16.0.0
+- e9bf0ac happy-style: @putout/plugin-printer v9.0.0
+
 2026.10.04, v1.0.9
 
 feature:
