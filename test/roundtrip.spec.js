@@ -226,3 +226,18 @@ test(`happy-style: roundtrip: page`, (t) => {
     t.transform('page');
     t.end();
 });
+
+test(`happy-style: roundtrip: pseudo-element-argument`, (t) => {
+    t.transform('pseudo-element-argument');
+    t.end();
+});
+
+test(`happy-style: roundtrip: pseudo-class-list`, (t) => {
+    t.transform('pseudo-class-list');
+    t.end();
+});
+
+test(`happy-style: roundtrip: combinator-deep`, (t) => {
+    t.transform('combinator-deep');
+    t.end();
+});
