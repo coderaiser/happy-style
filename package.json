@@ -63,7 +63,7 @@
     "@putout/test": "^16.0.0",
     "eslint": "^10.0.3",
     "eslint-plugin-node": "^11.0.0",
-    "eslint-plugin-putout": "^31.1.1",
+    "eslint-plugin-putout": "^32.1.0",
     "just-kebab-case": "^4.2.0",
     "madrun": "^13.0.1",
     "montag": "^2.0.1",
