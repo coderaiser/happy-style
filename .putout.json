@@ -1,4 +1,7 @@
 {
+    "rules": {
+        "type-checker": "on"
+    },
     "match": {
         "example": {
             "remove-console": "off"
